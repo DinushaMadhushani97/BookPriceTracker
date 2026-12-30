@@ -56,7 +56,7 @@ def main():
             elif choice == "2":
                 show(inventory.items, rate)
             elif choice == "3":
-                show(inventory.search(input("Search word: ")), rate)
+                show(inventory.search(input("Search key word: ")), rate)
             elif choice == "4":
                 title = input("Title: ")
                 price = input("Price (GBP): ")
