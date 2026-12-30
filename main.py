@@ -62,7 +62,7 @@ def main():
                 price = input("Price (GBP): ")
                 inventory.add(Item(title, price, "In stock"))
                 print("Added")
-            elif choice == "5":
+            elif choice == "5": 
                 book = find_book(inventory, rate)
                 print("Press Enter to keep the old value")
                 price = input("New price (GBP): ")
